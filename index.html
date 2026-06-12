@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <nav>
+            <div class="nav-left">
+                <h2> Kanban </h2>
+            </div>
+            <div class="nav-right" id="addNewTask"><button> Add New task</button></div>
+        </nav>
+        <section>
+            <div id="toDo" class="container">
+                <div class="top">
+                    <div class="left">
+                        <h3>TO-DO</h3>
+                    </div>
+                    <div class="right">0</div>
+                </div>
+
+            </div>
+            <div id="progress" class="container">
+                <div class="top">
+                    <div class="left">
+                        <h3>Progress</h3>
+                    </div>
+                    <div class="right">0</div>
+                </div>
+            </div>
+            <div id="done" class="container">
+                <div class="top">
+                    <div class="left">
+                        <h3>Done</h3>
+                    </div>
+                    <div class="right">0</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="newTaskSection">
+        <img src="remove.png" alt="cross">
+        <div class="center">
+            <input type="text" placeholder="Task Tittle">
+            <textarea placeholder="Task Description"></textarea>
+            <button id="create-task">Add task</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
